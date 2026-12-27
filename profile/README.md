@@ -1,29 +1,29 @@
 <p align="center">
   <a href="https://www.seerxo.com/">
-    <img src="https://raw.githubusercontent.com/semihbugrasezer/seerxo/main/assets/banner.svg" alt="Seerxo — Etsy listing intelligence" width="100%">
+    <img src="https://raw.githubusercontent.com/semihbugrasezer/seerxo/main/assets/banner.svg" alt="Seerxo: Etsy titles, descriptions and tags, written for you" width="100%">
   </a>
 </p>
 
-<h3 align="center">Etsy listing intelligence for sellers and AI agents</h3>
+<h3 align="center">Etsy titles, descriptions and tags, written for you</h3>
 
 <p align="center">
-  Audit what is weak, generate evidence-backed fixes, and measure the score before and after.<br>
-  Use the same Seerxo intelligence on the web, through the CLI and API, or inside an MCP client.
+  Describe your product once and get a listing that fits Etsy's limits. Already selling? See what is weak and fix it.<br>
+  One account for the website, Claude and the command line.
 </p>
 
 <p align="center">
-  <a href="https://www.seerxo.com/"><img alt="Web app" src="https://img.shields.io/badge/Web-Seerxo-7C3AED"></a>
-  <a href="https://www.npmjs.com/package/seerxo"><img alt="npm" src="https://img.shields.io/npm/v/seerxo?logo=npm"></a>
+  <a href="https://www.seerxo.com/"><img alt="Web app" src="https://img.shields.io/badge/web-seerxo.com-0f7a5a"></a>
+  <a href="https://www.npmjs.com/package/seerxo"><img alt="npm" src="https://img.shields.io/npm/v/seerxo?color=0f7a5a"></a>
   <a href="https://smithery.ai/servers/seerxo"><img alt="MCP" src="https://smithery.ai/badge/seerxo"></a>
-  <a href="https://github.com/semihbugrasezer/seerxo/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-22C55E"></a>
+  <a href="https://github.com/semihbugrasezer/seerxo/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0f7a5a"></a>
 </p>
 
 ## What Seerxo does
 
-- **Generate** Etsy-ready titles, descriptions, exactly 13 tags, attributes, and keyword targets.
-- **Audit** existing listings with an explainable SEO score, weak points, and prioritized fixes.
-- **Optimize** titles, descriptions, or tags with a before-and-after regression check.
-- **Research** Etsy autosuggest keywords without fabricated search-volume claims.
+- **Write** a title, a description and 13 tags from what you tell it about the product.
+- **Check** a listing for free: a score out of 100, the reason for every point lost, and the fix.
+- **Improve** a title, description or tags, with the score before and after.
+- **Find keywords** from Etsy's own search suggestions, without made-up search volumes.
 
 ## Use it where you already work
 
