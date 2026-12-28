@@ -8,7 +8,7 @@
 
 <p align="center">
   Describe your product once and get a listing that fits Etsy's limits. Already selling? See what is weak and fix it.<br>
-  One account for the website, Claude and the command line.
+  One account for the web, Claude, ChatGPT and the command line.
 </p>
 
 <p align="center">
@@ -25,23 +25,22 @@
 - **Improve** a title, description or tags, with the score before and after.
 - **Find keywords** from Etsy's own search suggestions, without made-up search volumes.
 
-## Use it where you already work
+## Choose how to use it
 
-| Surface | Best for | Start here |
+| | Best for | Start here |
 | --- | --- | --- |
-| Web | No-install listing audits and optimization | [Open Seerxo](https://www.seerxo.com/) |
-| CLI | Terminal workflows and automation | `npm install -g seerxo` |
-| MCP | Claude, ChatGPT, and other MCP clients | [`https://api.seerxo.com/mcp`](https://www.seerxo.com/docs) |
-| Skill | Agent-guided Etsy SEO workflow | `seerxo skill add` |
+| **Web app** | One listing, nothing to install | [Open Seerxo](https://www.seerxo.com/) |
+| **Claude and ChatGPT** | Asking for a listing in a chat | [Add the connector](https://github.com/semihbugrasezer/seerxo#claude-and-chatgpt) |
+| **Claude Code** | Listings from your terminal or editor | [Install the plugin](https://github.com/semihbugrasezer/seerxo#claude-code) |
+| **Command line** | Scripts and many products at once | [Quick start](https://github.com/semihbugrasezer/seerxo#quick-start) |
 
-## Projects
+## Open source
 
-- [**seerxo**](https://github.com/semihbugrasezer/seerxo) — CLI, MCP server, and Etsy SEO skill.
-- [**Seerxo MCP**](https://www.seerxo.com/docs) — remote MCP server for Claude and other clients.
-- [**bridge**](https://github.com/Seerxo/bridge) — OpenAI-compatible model bridge for Claude Code.
+- [**seerxo**](https://github.com/semihbugrasezer/seerxo): the command line tool, the MCP server for your own computer and the Claude Code skill.
+- [**bridge**](https://github.com/Seerxo/bridge): connects AI coding agents to model providers with an OpenAI-compatible API.
 
 ## Support
 
-[Documentation](https://www.seerxo.com/docs) · [Status](https://www.seerxo.com/status) · [GitHub Issues](https://github.com/semihbugrasezer/seerxo/issues) · [info@seerxo.com](mailto:info@seerxo.com)
+[Documentation](https://www.seerxo.com/docs) · [Status](https://www.seerxo.com/status) · [X](https://x.com/seerxoai) · [GitHub Issues](https://github.com/semihbugrasezer/seerxo/issues) · [info@seerxo.com](mailto:info@seerxo.com)
 
-<sub>Seerxo is an independent tool and is not affiliated with, endorsed by, or sponsored by Etsy, Inc.</sub>
+<sub>Seerxo is an independent product and is not affiliated with, endorsed by, or sponsored by Etsy, Inc.</sub>
